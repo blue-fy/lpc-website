@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="760" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0E254B"/>
+      <stop offset="1" stop-color="#142F60"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#2A3E63"/>
+      <stop offset="1" stop-color="#162742"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="760" height="320" rx="24" fill="url(#bg)"/>
+  <rect x="42" y="44" width="164" height="232" rx="20" fill="#203454"/>
+  <rect x="76" y="86" width="66" height="118" rx="28" fill="#E1B98D"/>
+  <rect x="64" y="194" width="92" height="72" rx="20" fill="#2D466C"/>
+  <rect x="88" y="210" width="64" height="16" rx="8" fill="#1B2E4C"/>
+  <path d="M136 112H144L150 156H130L136 112Z" fill="#1D2640"/>
+  <circle cx="110" cy="128" r="24" fill="#1A2238"/>
+  <path d="M180 96L188 112L204 114L192 126L196 144L180 136L164 144L168 126L156 114L172 112L180 96Z" fill="#F2C96E" opacity=".8"/>
+
+  <g opacity=".22">
+    <path d="M282 70H700" stroke="#F6D590" stroke-width="2"/>
+    <path d="M282 118H700" stroke="#F6D590" stroke-width="2"/>
+    <path d="M282 166H700" stroke="#F6D590" stroke-width="2"/>
+    <path d="M282 214H700" stroke="#F6D590" stroke-width="2"/>
+  </g>
+
+  <text x="292" y="146" fill="#F7F1E2" font-family="Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="2">WALKING</text>
+  <text x="292" y="202" fill="#F7F1E2" font-family="Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="2">BY FAITH</text>
+  <text x="294" y="246" fill="#D1D9E6" font-family="Arial, sans-serif" font-size="18" font-weight="600">Latest Sermon</text>
+
+  <circle cx="564" cy="160" r="38" fill="#FFF" opacity=".96"/>
+  <path d="M550 140L588 160L550 180V140Z" fill="#17315F"/>
+</svg>
